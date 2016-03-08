@@ -11,6 +11,9 @@ Assumption is that the admin console operates on the local node only for MVP.
 1. Monitoring
 
 ### Dashboard
+
+Expect the stats to come from the [`_expvars`](https://github.com/zgramana/expvarmon#sync-gateway-usage-guide) admin REST endpoint.
+
 1. Basic perf stats
   1. Memory
   1. CPU
@@ -33,6 +36,8 @@ Assumption is that the admin console operates on the local node only for MVP.
   1. Something like `tail -n 20 sync_gateway_errors.log`
 
 ### Data
+
+1. View docs
 
 ### Users & Roles
 
