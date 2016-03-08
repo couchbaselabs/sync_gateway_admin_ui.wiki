@@ -5,7 +5,7 @@ Assumption is that the admin console operates on the local node only for MVP.
 ### Major Sections
 
 1. Dashboard
-1. Data
+1. Documents
 1. Users & Roles
 1. Configuration
 1. Monitoring
@@ -14,26 +14,21 @@ Assumption is that the admin console operates on the local node only for MVP.
 
 Expect the stats to come from the [`_expvars`](https://github.com/zgramana/expvarmon#sync-gateway-usage-guide) admin REST endpoint.
 
-1. Basic perf stats
-  1. Memory
-  1. CPU
-  1. Network throughput per interface
-
-1. Foreach db: Basic SG database stats
-  1. Writes per second
-  1. Reads per second
-  1. Total active docs
-  1. Total channels
-  1. Total users and roles
-
-1. Basic cluster stats
-  1. CBS stuff?
-
-1. Basic monitoring stats
-  1. Uptime
-  1. Running version
-  1. Updates available?
-  1. Something like `tail -n 20 sync_gateway_errors.log`
+1. Summarize **Monitoring** section: Basic perf stats
+  1. Basic system-level stats
+    1. Uptime
+    1. Running version
+    1. Updates available?
+    1. Something like `tail -n 20 sync_gateway_errors.log`
+    1. Memory
+    1. CPU
+    1. Network throughput
+  1. Basic cluster stats
+    1. Uptime strip?
+    1. CBS stuff?
+1. Summarize **Configuration** section: 
+  Foreach db: Basic SG database stats
+    1. Total active sessions
 
 ### Data
 
@@ -88,3 +83,33 @@ Expect the stats to come from the [`_expvars`](https://github.com/zgramana/expva
   1. Continue at the dashboard with "first run hints"/quick tour.
 
 ### Monitoring
+
+1. Dashboard
+   1. Alerts/inbox
+   1. Key stats/trends
+1. Perf counters
+  1. Server stats
+    1. Network throughput per interface
+    1. Uptime
+    1. Running version
+    1. Updates available?
+    1. Something like `tail -n 20 sync_gateway_errors.log`
+    1. Memory
+    1. CPU
+    1. Network throughput
+  1. Foreach db: SG database stats
+    1. Writes per second
+    1. Reads per second
+    1. Total active docs
+    1. Total channels
+    1. Total users and roles
+    1. Total active sessions
+    1. Total channels
+    1. Total users and roles
+  1. Basic cluster stats
+    1. Uptime strip?
+    1. CBS stuff?1. View Logs
+1. CB Lite Log Manager
+  1. Aggregates
+  1. Log Viewer
+  1. Configure remote logging
