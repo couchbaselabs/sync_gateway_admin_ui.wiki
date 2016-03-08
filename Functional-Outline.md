@@ -12,7 +12,7 @@
   1. CPU
   1. Network throughput per interface
 
-1. Basic SG database stats
+1. Foreach db: Basic SG database stats
   1. Writes per second
   1. Reads per second
   1. Total active docs
