@@ -104,7 +104,8 @@ Expect the stats to come from the [`_expvars`](https://github.com/zgramana/expva
   1. List events
   1. Assign handlers to events
   1. Manage dead-letter queue
-1. Advanced Server Settings  
+1. Advanced Server Settings
+
 ### Monitoring
 1. Dashboard
    1. Alerts/inbox
