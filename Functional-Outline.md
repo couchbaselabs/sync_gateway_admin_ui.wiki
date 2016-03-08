@@ -29,6 +29,14 @@ Expect the stats to come from the [`_expvars`](https://github.com/zgramana/expva
 1. Summarize **Configuration** section: 
   Foreach db: Basic SG database stats
     1. Total active sessions
+1. Summarize Users and Roles:
+  1. Currently logged in users.
+  1. Top 5 most active users?
+  1. Total users
+  1. Total roles
+1. Summarize Logging section:
+  1. Total size of logs on disk
+  1. Something like `tail -n 5 sync_gateway_errors.log`
 
 ### Data
 
@@ -42,6 +50,13 @@ Expect the stats to come from the [`_expvars`](https://github.com/zgramana/expva
   1. Select a channel to view revisions contained in channel
 1. Sync Function ('Routing' instead?)
   1. Sync Function Editor
+    1. Preview mode
+    1. Deploy mode
+  1. [Deployed|Preview] Process a random document
+    1. Channels
+    1. Access
+1. M/R Views
+  1. Design doc editor
     1. Preview mode
     1. Deploy mode
   1. [Deployed|Preview] Process a random document
@@ -81,9 +96,16 @@ Expect the stats to come from the [`_expvars`](https://github.com/zgramana/expva
      1. Provide storage settings (based on selected storage type)
      1. [optional] Advanced configuration options
   1. Continue at the dashboard with "first run hints"/quick tour.
-
+1. Database Manager
+1. Authentication Manager
+1. Replication Manager
+  1. Setup SG-to-SG replications
+1. Webhook Manager
+  1. List events
+  1. Assign handlers to events
+  1. Manage dead-letter queue
+1. Advanced Server Settings  
 ### Monitoring
-
 1. Dashboard
    1. Alerts/inbox
    1. Key stats/trends
