@@ -70,5 +70,21 @@ Expect the stats to come from the [`_expvars`](https://github.com/zgramana/expva
     1. Delete
 
 ### Configuration
+1. First-run experience
+  1. Choose admin interface and port
+  1. Choose admin model
+    1. Password?
+    1. Create admin users
+  1. Save and reload, then continue with
+  1. [optional] Advanced configuration options
+  1. Create a database
+     1. Name
+     1. Choose storage type
+       1. CB Bucket
+       1. CBForest Bucket
+       1. Walrus Bucket
+     1. Provide storage settings (based on selected storage type)
+     1. [optional] Advanced configuration options
+  1. Continue at the dashboard with "first run hints"/quick tour.
 
 ### Monitoring
