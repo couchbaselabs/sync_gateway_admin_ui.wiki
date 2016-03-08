@@ -12,6 +12,8 @@ Assumption is that the admin console operates on the local node only for MVP.
 
 ### Dashboard
 
+Any item from the content sections should be able to be "promoted" or "pinned" to the Dashboard for quick access.
+
 Expect the stats to come from the [`_expvars`](https://github.com/zgramana/expvarmon#sync-gateway-usage-guide) admin REST endpoint.
 
 1. Summarize **Monitoring** section: Basic perf stats
@@ -29,12 +31,12 @@ Expect the stats to come from the [`_expvars`](https://github.com/zgramana/expva
 1. Summarize **Configuration** section: 
   Foreach db: Basic SG database stats
     1. Total active sessions
-1. Summarize Users and Roles:
+1. Summarize **Users and Roles** section:
   1. Currently logged in users.
   1. Top 5 most active users?
   1. Total users
   1. Total roles
-1. Summarize Logging section:
+1. Summarize **Logging** section:
   1. Total size of logs on disk
   1. Something like `tail -n 5 sync_gateway_errors.log`
 
