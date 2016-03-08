@@ -1,3 +1,7 @@
+### Overview
+
+Assumption is that the admin console operates on the local node only for MVP.
+
 ### Major Sections
 
 1. Dashboard
