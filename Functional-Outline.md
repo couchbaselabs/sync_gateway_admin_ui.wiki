@@ -127,8 +127,6 @@ Expect the stats to come from the [`_expvars`](https://github.com/zgramana/expva
     1. Total channels
     1. Total users and roles
     1. Total active sessions
-    1. Total channels
-    1. Total users and roles
   1. Basic cluster stats
     1. Uptime strip?
     1. CBS stuff?1. View Logs
