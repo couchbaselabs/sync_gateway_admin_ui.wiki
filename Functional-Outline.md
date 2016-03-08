@@ -39,6 +39,7 @@ Expect the stats to come from the [`_expvars`](https://github.com/zgramana/expva
 1. Summarize **Logging** section:
   1. Total size of logs on disk
   1. Something like `tail -n 5 sync_gateway_errors.log`
+1. User-specified shortcuts
 
 ### Data
 
