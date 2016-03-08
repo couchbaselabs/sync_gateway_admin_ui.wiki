@@ -4,6 +4,8 @@ Assumption is that the admin console operates on the local node only for MVP.
 
 TBD: the supported set of browsers and versions.
 
+Define a composeable "application bus" API for this app for modular plug-ability of sections.
+
 ### Major Sections
 
 1. Dashboard
