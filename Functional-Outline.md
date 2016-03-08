@@ -37,9 +37,37 @@ Expect the stats to come from the [`_expvars`](https://github.com/zgramana/expva
 
 ### Data
 
-1. View docs
+1. Documents
+  1. Scroll through all_docs, limit 50 (use typical "scroll for more" pattern, following the standard 2*{number_of_rows_already_visible} paradigm).
+  1. CRUD operations
+  1. Revtree visualizer
+  1. Conflict visualizer \ resolver (think `kdiff`, `opendiff`, etc)
+1. Channels
+  1. Scroll through list of channels
+  1. Select a channel to view revisions contained in channel
+1. Sync Function ('Routing' instead?)
+  1. Sync Function Editor
+    1. Preview mode
+    1. Deploy mode
+  1. [Deployed|Preview] Process a random document
+    1. Channels
+    1. Access
 
 ### Users & Roles
+1. Users
+  1. List
+  1. Detail
+  1. If not read-only:
+    1. Create
+    1. Edit 
+    1. Delete
+1. Roles
+  1. List
+  1. Detail
+  1. If not read-only:
+    1. Create
+    1. Edit 
+    1. Delete
 
 ### Configuration
 
