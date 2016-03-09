@@ -136,7 +136,11 @@ Expect the stats to come from the [`_expvars`](https://github.com/zgramana/expva
     1. Total active sessions
   1. Basic cluster stats
     1. Uptime strip?
-    1. CBS stuff?1. View Logs
+    1. CBS stuff?
+1. SG Log Manager
+  1. View logs
+  1. Filter logs
+  1. Send logs to Couchbase (wraps `sgcollect_info` tool)
 1. CB Lite Log Manager
   1. Aggregates
   1. Log Viewer
